@@ -1,0 +1,53 @@
+{
+  "raw_rows": 120390,
+  "clean_rows": 119551,
+  "rejected_rows": 839,
+  "rejection_rate_pct": 0.697,
+  "days_monitored": 1096,
+  "critical_outage_days": 4,
+  "volume_spike_days": 2,
+  "flagged_dates": [
+    {
+      "date": "2024-02-07",
+      "txn_count": 84,
+      "expected_mean": 113.8,
+      "z_score": -3.09,
+      "status": "CRITICAL_OUTAGE"
+    },
+    {
+      "date": "2024-04-24",
+      "txn_count": 141,
+      "expected_mean": 106.4,
+      "z_score": 4.05,
+      "status": "VOLUME_SPIKE"
+    },
+    {
+      "date": "2025-04-07",
+      "txn_count": 75,
+      "expected_mean": 110.4,
+      "z_score": -3.34,
+      "status": "CRITICAL_OUTAGE"
+    },
+    {
+      "date": "2025-08-07",
+      "txn_count": 148,
+      "expected_mean": 110.3,
+      "z_score": 3.59,
+      "status": "VOLUME_SPIKE"
+    },
+    {
+      "date": "2025-10-04",
+      "txn_count": 84,
+      "expected_mean": 112.2,
+      "z_score": -3.2,
+      "status": "CRITICAL_OUTAGE"
+    },
+    {
+      "date": "2025-11-15",
+      "txn_count": 15,
+      "expected_mean": 107.4,
+      "z_score": -8.28,
+      "status": "CRITICAL_OUTAGE"
+    }
+  ]
+}

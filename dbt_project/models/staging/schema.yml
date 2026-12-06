@@ -1,0 +1,21 @@
+version: 2
+
+models:
+  - name: stg_transactions
+    description: "Cleaned and deduplicated credit/debit card transactions"
+    columns:
+      - name: transaction_id
+        tests:
+          - unique
+          - not_null
+      - name: txn_date
+        tests:
+          - not_null
+      - name: amount_usd
+        tests:
+          - not_null
+      - name: card_type
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['CREDIT', 'DEBIT']
