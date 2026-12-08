@@ -1,8 +1,13 @@
+
+.env
+.streamlit/secrets.toml
+
+# Skip large raw CSVs and temporary build/cache files
 data/raw/*.csv
-data/*.duckdb
 data/*.duckdb.wal
 dbt_project/target/
 dbt_project/logs/
 __pycache__/
 *.pyc
 .venv/
+**/secrets.toml
