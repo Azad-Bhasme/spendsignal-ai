@@ -13,6 +13,10 @@
 - **Agentic AI Equity Research Analyst:** Multi-tool AI agent (**Google Gemini 2.5 Flash** function calling + grounded fallback) that autonomously queries DuckDB (KPIs, SEC Nowcast, DataOps Health, and read-only Text-to-SQL) to write structured research memos.
 - **Interactive 4-Tab Dashboard:** Built with **Streamlit & Plotly** for exploring revenue forecasts, merchant mappings, DataOps outage alerts, and live AI agent Q&A.
 
+
+🔺Live App🔻: [https://spendsignal-aib.streamlit.app/](https://spendsignal-aib.streamlit.app/)
+
+
 ---
 
 ## 🏗️ Architecture
